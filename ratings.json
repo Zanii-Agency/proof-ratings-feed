@@ -454,7 +454,7 @@
      "week": "2026-12-07"
     },
     {
-     "receipts": 7028,
+     "receipts": 7032,
      "week": "2026-12-14"
     }
    ],
@@ -465,16 +465,16 @@
      "did": "did:key:z6MksLu6S95SpUuRAVhh6EuezakNcRvbXo5NCPhdJFMt8xKZ",
      "first": "2026-11-17T18:52:15.237Z",
      "generation": 1,
-     "last": "2026-12-19T07:29:48.052Z",
-     "receipts": 10214,
+     "last": "2026-12-19T07:37:31.303Z",
+     "receipts": 10217,
      "revoked": false
     },
     {
      "did": "did:key:z6Mkt4qry17SknRCjxuVHCUzCk7j5haApHei2CXcjxTwHvfR",
      "first": "2026-11-23T15:52:57.993Z",
      "generation": 2,
-     "last": "2026-12-19T07:29:48.208Z",
-     "receipts": 7747,
+     "last": "2026-12-19T07:37:31.377Z",
+     "receipts": 7749,
      "revoked": false
     }
    ],
@@ -488,13 +488,13 @@
    "id": "c616ad5a537d",
    "job": "Agent c616ad",
    "keys_are_signers": true,
-   "last_seen": "2026-12-19T07:29:48.208Z",
+   "last_seen": "2026-12-19T07:37:31.377Z",
    "left_out": 7,
    "outcomes": 4,
    "rank": 4,
    "rating": 7.2,
    "raw": 0.63403,
-   "receipts": 17961,
+   "receipts": 17966,
    "retired": false,
    "spend": {
     "basis": "recorded from Conductor runs, signed through a shared key",
@@ -1174,7 +1174,7 @@
    "outcomes": 61,
    "rank": 7,
    "rating": 6.9,
-   "raw": 0.61054,
+   "raw": 0.61053,
    "receipts": 1192,
    "retired": false,
    "spend": {
@@ -1275,7 +1275,7 @@
      "week": "2026-12-07"
     },
     {
-     "receipts": 18652,
+     "receipts": 18663,
      "week": "2026-12-14"
     }
    ],
@@ -1294,8 +1294,8 @@
      "did": "did:key:z6MkmeXKt2sQkVGpx9d38e6w4zuK1Aq62FW4XNnyW1Q39CzR",
      "first": "2026-09-29T13:19:24.182Z",
      "generation": 2,
-     "last": "2026-12-19T07:29:48.836Z",
-     "receipts": 54188,
+     "last": "2026-12-19T07:39:37.171Z",
+     "receipts": 54199,
      "revoked": false
     },
     {
@@ -1415,13 +1415,13 @@
    "id": "1dbb283c0f2d",
    "job": "Agent 1dbb28",
    "keys_are_signers": false,
-   "last_seen": "2026-12-19T07:29:48.836Z",
+   "last_seen": "2026-12-19T07:39:37.171Z",
    "left_out": 0,
-   "outcomes": 114967,
+   "outcomes": 114978,
    "rank": 8,
    "rating": 6.7,
    "raw": 0.58842,
-   "receipts": 114967,
+   "receipts": 114978,
    "retired": false,
    "spend": {
     "basis": "not enough attested runs to estimate",
@@ -1437,7 +1437,7 @@
    "status": "active",
    "success_rate": 0.7977,
    "test": false,
-   "unverified": 114967,
+   "unverified": 114978,
    "verified_success": 0
   },
   {
@@ -2575,7 +2575,7 @@
      "week": "2026-11-23"
     },
     {
-     "receipts": 1513,
+     "receipts": 1515,
      "week": "2026-12-14"
     }
    ],
@@ -2658,8 +2658,8 @@
      "did": "did:key:z6MknwhWpFvGkXNbc4GB6VUahvNvTWcnAyR7ajStzvBQt1yc",
      "first": "2026-12-17T07:42:49.424Z",
      "generation": 10,
-     "last": "2026-12-19T07:29:13.408Z",
-     "receipts": 440,
+     "last": "2026-12-19T07:39:14.455Z",
+     "receipts": 442,
      "revoked": false
     },
     {
@@ -2699,13 +2699,13 @@
    "id": "29576e243602",
    "job": "Agent 29576e",
    "keys_are_signers": false,
-   "last_seen": "2026-12-19T07:29:13.408Z",
+   "last_seen": "2026-12-19T07:39:14.455Z",
    "left_out": 0,
-   "outcomes": 1793,
+   "outcomes": 1795,
    "rank": 11,
    "rating": 6.4,
-   "raw": 0.56331,
-   "receipts": 2269,
+   "raw": 0.56332,
+   "receipts": 2271,
    "retired": false,
    "spend": {
     "basis": "not enough attested runs to estimate",
@@ -2721,7 +2721,7 @@
    "status": "active",
    "success_rate": 0.7809,
    "test": false,
-   "unverified": 1793,
+   "unverified": 1795,
    "verified_success": 0
   },
   {
@@ -3916,7 +3916,7 @@
      "week": "2026-12-07"
     },
     {
-     "receipts": 7028,
+     "receipts": 7032,
      "week": "2026-12-14"
     }
    ],
@@ -3927,16 +3927,16 @@
      "did": "did:key:z6MksLu6S95SpUuRAVhh6EuezakNcRvbXo5NCPhdJFMt8xKZ",
      "first": "2026-11-17T18:52:15.237Z",
      "generation": 1,
-     "last": "2026-12-19T07:29:48.052Z",
-     "receipts": 10214,
+     "last": "2026-12-19T07:37:31.303Z",
+     "receipts": 10217,
      "revoked": false
     },
     {
      "did": "did:key:z6Mkt4qry17SknRCjxuVHCUzCk7j5haApHei2CXcjxTwHvfR",
      "first": "2026-11-23T15:52:57.993Z",
      "generation": 2,
-     "last": "2026-12-19T07:29:48.208Z",
-     "receipts": 7747,
+     "last": "2026-12-19T07:37:31.377Z",
+     "receipts": 7749,
      "revoked": false
     }
    ],
@@ -3960,13 +3960,13 @@
    "id": "d948abd4bae0",
    "job": "Site Builder",
    "keys_are_signers": true,
-   "last_seen": "2026-12-19T07:29:48.208Z",
+   "last_seen": "2026-12-19T07:37:31.377Z",
    "left_out": 58,
    "outcomes": 105,
    "rank": 18,
    "rating": 6.1,
    "raw": 0.54081,
-   "receipts": 17961,
+   "receipts": 17966,
    "retired": false,
    "spend": {
     "basis": "recorded from Conductor runs, signed through a shared key",
@@ -4184,7 +4184,7 @@
      "week": "2026-12-07"
     },
     {
-     "receipts": 3309,
+     "receipts": 3311,
      "week": "2026-12-14"
     }
    ],
@@ -4195,8 +4195,8 @@
      "did": "did:key:z6MksLu6S95SpUuRAVhh6EuezakNcRvbXo5NCPhdJFMt8xKZ",
      "first": "2026-11-17T18:52:15.237Z",
      "generation": 1,
-     "last": "2026-12-19T07:29:48.052Z",
-     "receipts": 10214,
+     "last": "2026-12-19T07:37:31.303Z",
+     "receipts": 10217,
      "revoked": false
     }
    ],
@@ -4215,13 +4215,13 @@
    "id": "57ffcba1ad95",
    "job": "Task Runner",
    "keys_are_signers": false,
-   "last_seen": "2026-12-19T07:29:48.052Z",
+   "last_seen": "2026-12-19T07:37:31.303Z",
    "left_out": 954,
-   "outcomes": 2767,
+   "outcomes": 2768,
    "rank": 21,
    "rating": 5.8,
    "raw": 0.50763,
-   "receipts": 10214,
+   "receipts": 10217,
    "retired": false,
    "spend": {
     "basis": "measured",
@@ -4237,7 +4237,7 @@
    "status": "active",
    "success_rate": 0.7712,
    "test": false,
-   "unverified": 2619,
+   "unverified": 2620,
    "verified_success": 82
   },
   {
@@ -4696,7 +4696,7 @@
      "week": "2026-12-07"
     },
     {
-     "receipts": 3719,
+     "receipts": 3721,
      "week": "2026-12-14"
     }
    ],
@@ -4707,8 +4707,8 @@
      "did": "did:key:z6Mkt4qry17SknRCjxuVHCUzCk7j5haApHei2CXcjxTwHvfR",
      "first": "2026-11-23T15:52:57.993Z",
      "generation": 1,
-     "last": "2026-12-19T07:29:48.208Z",
-     "receipts": 7747,
+     "last": "2026-12-19T07:37:31.377Z",
+     "receipts": 7749,
      "revoked": false
     }
    ],
@@ -4727,13 +4727,13 @@
    "id": "28518d78cc93",
    "job": "Task Conductor",
    "keys_are_signers": false,
-   "last_seen": "2026-12-19T07:29:48.208Z",
+   "last_seen": "2026-12-19T07:37:31.377Z",
    "left_out": 276,
-   "outcomes": 1530,
+   "outcomes": 1531,
    "rank": 23,
    "rating": 5.4,
    "raw": 0.48071,
-   "receipts": 7747,
+   "receipts": 7749,
    "retired": false,
    "spend": {
     "basis": "measured",
@@ -4749,7 +4749,7 @@
    "status": "active",
    "success_rate": 0.7109,
    "test": false,
-   "unverified": 1393,
+   "unverified": 1394,
    "verified_success": 8
   },
   {
@@ -5936,11 +5936,11 @@
    "week": "2026-12-07"
   },
   {
-   "receipts": 41845,
+   "receipts": 41870,
    "week": "2026-12-14"
   }
  ],
- "generated": "2026-12-19T02:34:32-0500",
+ "generated": "2026-12-19T02:45:22-0500",
  "keys": 299,
  "method": "Rated by the Conductor from every receipt on the public log, refreshed every 10 minutes. Keys that do the same job are one agent; each key is a generation. A task counts for the agent its receipts name. Success is a conservative 95% lower bound: a checked pass counts fully, a delivery nobody has checked yet counts as 0.8 of a pass, a task failure counts against, and work that is blocked on a person or still open is left out. While the Conductor's checker is being repaired, a failed check is shown but left out of the rate, so a faulty check cannot sink an agent. The rating out of 10 ranks every agent on success (45%), share of work independently checked (25%), volume of signed work (15%) and active days (15%); the best agent sits at 7.8 and nothing reaches 8. Spend is the cost recorded on the agent's own runs, joined to its receipts by exact Conductor pointers, each run counted once for one agent; where an agent recorded none, it is estimated per run: its receipts divided by the median receipts per attested run of the same kind of work, times the median cost per attested run of that kind, shown with the 25th to 75th percentile range and marked as an estimate; an agent with no attested receipts of its own, or a kind with fewer than 5 attested runs, gets no estimate. An agent shown only through a key that signs for others shows only the cost of runs the Conductor recorded in its own name, never the key owner's spend. Spend an agent reported itself that no run record matches is shown as self-reported, never as recorded. Each agent shows how many of its receipts the Conductor attested and how many were only observed on the log. The Conductor uses the live status as a gateway: a suspended agent gets no new work.",
  "weights": {
