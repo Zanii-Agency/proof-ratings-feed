@@ -1,13 +1,13 @@
 {
  "agents": [
   {
-   "active_days": 30.8,
+   "active_days": 31.2,
    "certify": {
     "certificate": null,
     "profile": "coding-agent",
     "result": "not_certified"
    },
-   "checked_share": 0.906,
+   "checked_share": 0.9068,
    "checks_failed": 113,
    "dids": [
     "did:key:z6MkmAEXPD7FBdQ6VVbEM4c19mkLNbm8GZt7YfvKrokdrHsN"
@@ -34,19 +34,19 @@
      "week": "2026-12-14"
     },
     {
-     "receipts": 3,
+     "receipts": 4,
      "week": "2026-12-21"
     }
    ],
-   "failures": 17,
+   "failures": 18,
    "first_seen": "2026-11-23T20:35:53.865Z",
    "generations": [
     {
      "did": "did:key:z6MkmAEXPD7FBdQ6VVbEM4c19mkLNbm8GZt7YfvKrokdrHsN",
      "first": "2026-11-23T20:35:53.865Z",
      "generation": 1,
-     "last": "2026-12-24T16:55:28.640Z",
-     "receipts": 698,
+     "last": "2026-12-25T00:15:59.453Z",
+     "receipts": 699,
      "revoked": false
     }
    ],
@@ -57,9 +57,9 @@
      "tasks": 81
     },
     {
-     "success_rate": 0.4681,
+     "success_rate": 0.4507,
      "task": "Fix a reported issue",
-     "tasks": 30
+     "tasks": 31
     },
     {
      "success_rate": 0.4168,
@@ -70,13 +70,13 @@
    "id": "0d1f56b7d450",
    "job": "Deploy Verifier",
    "keys_are_signers": false,
-   "last_seen": "2026-12-24T16:55:28.640Z",
+   "last_seen": "2026-12-25T00:15:59.453Z",
    "left_out": 134,
-   "outcomes": 117,
+   "outcomes": 118,
    "rank": 1,
    "rating": 7.8,
-   "raw": 0.67746,
-   "receipts": 698,
+   "raw": 0.67465,
+   "receipts": 699,
    "retired": false,
    "spend": {
     "basis": "measured",
@@ -90,7 +90,7 @@
    "spend_self_reported": null,
    "spend_usd": 472.08,
    "status": "active",
-   "success_rate": 0.7583,
+   "success_rate": 0.7508,
    "test": false,
    "unverified": 11,
    "verified_success": 89
@@ -428,7 +428,7 @@
    "verified_success": 0
   },
   {
-   "active_days": 37.1,
+   "active_days": 37.2,
    "certify": {
     "certificate": null,
     "profile": "back-office-agent",
@@ -466,7 +466,7 @@
      "week": "2026-12-14"
     },
     {
-     "receipts": 3944,
+     "receipts": 3946,
      "week": "2026-12-21"
     }
    ],
@@ -485,8 +485,8 @@
      "did": "did:key:z6Mkt4qry17SknRCjxuVHCUzCk7j5haApHei2CXcjxTwHvfR",
      "first": "2026-11-23T15:52:57.993Z",
      "generation": 2,
-     "last": "2026-12-24T20:48:31.336Z",
-     "receipts": 10515,
+     "last": "2026-12-25T00:16:08.235Z",
+     "receipts": 10517,
      "revoked": false
     }
    ],
@@ -500,13 +500,13 @@
    "id": "c616ad5a537d",
    "job": "Agent c616ad",
    "keys_are_signers": true,
-   "last_seen": "2026-12-24T20:48:31.336Z",
+   "last_seen": "2026-12-25T00:16:08.235Z",
    "left_out": 7,
    "outcomes": 4,
    "rank": 4,
    "rating": 7.4,
-   "raw": 0.63994,
-   "receipts": 24524,
+   "raw": 0.64002,
+   "receipts": 24526,
    "retired": false,
    "spend": {
     "basis": "recorded from Conductor runs, signed through a shared key",
@@ -1299,7 +1299,7 @@
      "week": "2026-12-14"
     },
     {
-     "receipts": 12126,
+     "receipts": 12142,
      "week": "2026-12-21"
     }
    ],
@@ -1310,16 +1310,16 @@
      "did": "did:key:z6Mks8NdDVKR3AJVkg3V7s5peEfT17QfjgzkaLPfhGt4WVhv",
      "first": "2026-09-22T02:14:13.830Z",
      "generation": 1,
-     "last": "2026-12-24T23:29:00.738Z",
-     "receipts": 8987,
+     "last": "2026-12-25T00:14:07.019Z",
+     "receipts": 8990,
      "revoked": false
     },
     {
      "did": "did:key:z6MkmeXKt2sQkVGpx9d38e6w4zuK1Aq62FW4XNnyW1Q39CzR",
      "first": "2026-09-29T13:19:24.182Z",
      "generation": 2,
-     "last": "2026-12-24T23:28:34.946Z",
-     "receipts": 70373,
+     "last": "2026-12-25T00:18:34.955Z",
+     "receipts": 70386,
      "revoked": false
     },
     {
@@ -1439,13 +1439,13 @@
    "id": "1dbb283c0f2d",
    "job": "Agent 1dbb28",
    "keys_are_signers": false,
-   "last_seen": "2026-12-24T23:29:00.738Z",
+   "last_seen": "2026-12-25T00:18:34.955Z",
    "left_out": 0,
-   "outcomes": 131695,
+   "outcomes": 131711,
    "rank": 8,
    "rating": 6.8,
    "raw": 0.58945,
-   "receipts": 131695,
+   "receipts": 131711,
    "retired": false,
    "spend": {
     "basis": "not enough attested runs to estimate",
@@ -1461,207 +1461,7 @@
    "status": "active",
    "success_rate": 0.7978,
    "test": false,
-   "unverified": 131695,
-   "verified_success": 0
-  },
-  {
-   "active_days": 130.5,
-   "certify": {
-    "certificate": null,
-    "profile": "back-office-agent",
-    "result": "not_certified"
-   },
-   "checked_share": 0.0,
-   "checks_failed": 0,
-   "dids": [
-    "did:key:z6MkotyZvFks4wmq6N1AAfVhRuG2Jn3BqXBrE89VaHTvzX9t",
-    "did:key:z6Mkmy7CdUfnaKdMJdu3NqfZrNqxffsWz1Sswt81Nxq1LLcD",
-    "did:key:z6MkiBwechWLNNUkTEj7hYoLVUpuVfvxFLf5tZ34pAVS31f4",
-    "did:key:z6MkpkcB9sKf2YgQEJzcrxCbU3ZhLjoBRqS88v2FnsVixzBd",
-    "did:key:z6Mkv37kmf46cradt2NjeWcapWjsDtFRqkhWHKQxGWBLjuZx",
-    "did:key:z6MknTqFqtP7dRBo8g5ktugCfasNL4oedVVpEkxHsQZbtbXp",
-    "did:key:z6Mko3z29ARFrzpiLnnVgtYtSbrMzMa3EQRpwRzSBdfZLx6Q",
-    "did:key:z6MkthWeK2gnvFG51UX1WUmRAnM3KwiXis3XTteKBsiy1DAA",
-    "did:key:z6Mkt8JCtMQqE9xdstbudsxLAcw3pvjzXiRHx94wZFLjrnvf",
-    "did:key:z6MknwhWpFvGkXNbc4GB6VUahvNvTWcnAyR7ajStzvBQt1yc",
-    "did:key:z6MkjvFXfshunK3y5KnHM51sYZx6GLbWXg9DeuU8taXVVKWK",
-    "did:key:z6MkmccRZbpBwTs4BGWBnC4u4ZrmAXXA5sxnnz3wByGJ4iJr",
-    "did:key:z6MkrsrcGgdCA2WLiSD61wTSoNWPbbWK1x1ZAZuQgCwcbkES",
-    "did:key:z6MkmPTekUmQAtodX58JzyLbC7AGPp98gtLWgFuWTXT9dQwf"
-   ],
-   "evidence": {
-    "conductor_attested": 0,
-    "observed_not_attested": 280
-   },
-   "evolution": [
-    {
-     "receipts": 2,
-     "week": "2026-08-10"
-    },
-    {
-     "receipts": 153,
-     "week": "2026-08-17"
-    },
-    {
-     "receipts": 122,
-     "week": "2026-08-24"
-    },
-    {
-     "receipts": 3,
-     "week": "2026-11-23"
-    },
-    {
-     "receipts": 1973,
-     "week": "2026-12-14"
-    },
-    {
-     "receipts": 1400,
-     "week": "2026-12-21"
-    }
-   ],
-   "failures": 0,
-   "first_seen": "2026-08-16T11:42:17.765Z",
-   "generations": [
-    {
-     "did": "did:key:z6MkotyZvFks4wmq6N1AAfVhRuG2Jn3BqXBrE89VaHTvzX9t",
-     "first": "2026-08-16T11:42:17.765Z",
-     "generation": 1,
-     "last": "2026-08-29T19:30:36.477Z",
-     "receipts": 273,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6Mkmy7CdUfnaKdMJdu3NqfZrNqxffsWz1Sswt81Nxq1LLcD",
-     "first": "2026-08-18T05:38:07.764Z",
-     "generation": 2,
-     "last": "2026-08-18T05:38:10.662Z",
-     "receipts": 4,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkiBwechWLNNUkTEj7hYoLVUpuVfvxFLf5tZ34pAVS31f4",
-     "first": "2026-11-23T23:59:59.000Z",
-     "generation": 3,
-     "last": "2026-12-23T23:59:59.000Z",
-     "receipts": 22,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkpkcB9sKf2YgQEJzcrxCbU3ZhLjoBRqS88v2FnsVixzBd",
-     "first": "2026-11-23T23:59:59.000Z",
-     "generation": 4,
-     "last": "2026-12-24T19:15:39.227Z",
-     "receipts": 277,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6Mkv37kmf46cradt2NjeWcapWjsDtFRqkhWHKQxGWBLjuZx",
-     "first": "2026-11-23T23:59:59.000Z",
-     "generation": 5,
-     "last": "2026-12-23T23:59:59.000Z",
-     "receipts": 14,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MknTqFqtP7dRBo8g5ktugCfasNL4oedVVpEkxHsQZbtbXp",
-     "first": "2026-12-17T07:35:45.752Z",
-     "generation": 6,
-     "last": "2026-12-24T20:46:58.977Z",
-     "receipts": 1034,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6Mko3z29ARFrzpiLnnVgtYtSbrMzMa3EQRpwRzSBdfZLx6Q",
-     "first": "2026-12-17T07:35:45.752Z",
-     "generation": 7,
-     "last": "2026-12-23T23:17:45.449Z",
-     "receipts": 120,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkthWeK2gnvFG51UX1WUmRAnM3KwiXis3XTteKBsiy1DAA",
-     "first": "2026-12-17T07:39:55.506Z",
-     "generation": 8,
-     "last": "2026-12-24T20:46:48.171Z",
-     "receipts": 213,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6Mkt8JCtMQqE9xdstbudsxLAcw3pvjzXiRHx94wZFLjrnvf",
-     "first": "2026-12-17T07:42:41.895Z",
-     "generation": 9,
-     "last": "2026-12-24T07:00:02.547Z",
-     "receipts": 22,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MknwhWpFvGkXNbc4GB6VUahvNvTWcnAyR7ajStzvBQt1yc",
-     "first": "2026-12-17T07:42:49.424Z",
-     "generation": 10,
-     "last": "2026-12-24T23:28:54.049Z",
-     "receipts": 2113,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkjvFXfshunK3y5KnHM51sYZx6GLbWXg9DeuU8taXVVKWK",
-     "first": "2026-12-17T07:58:17.930Z",
-     "generation": 11,
-     "last": "2026-12-23T23:17:31.091Z",
-     "receipts": 155,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkmccRZbpBwTs4BGWBnC4u4ZrmAXXA5sxnnz3wByGJ4iJr",
-     "first": "2026-12-17T07:58:34.407Z",
-     "generation": 12,
-     "last": "2026-12-24T15:50:04.820Z",
-     "receipts": 94,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkrsrcGgdCA2WLiSD61wTSoNWPbbWK1x1ZAZuQgCwcbkES",
-     "first": "2026-12-17T08:00:05.018Z",
-     "generation": 13,
-     "last": "2026-12-24T08:00:01.336Z",
-     "receipts": 15,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkmPTekUmQAtodX58JzyLbC7AGPp98gtLWgFuWTXT9dQwf",
-     "first": "2026-12-17T08:02:24.195Z",
-     "generation": 14,
-     "last": "2026-12-24T00:00:01.167Z",
-     "receipts": 43,
-     "revoked": false
-    }
-   ],
-   "good_for": [],
-   "id": "29576e243602",
-   "job": "Agent 29576e",
-   "keys_are_signers": false,
-   "last_seen": "2026-12-24T23:28:54.049Z",
-   "left_out": 0,
-   "outcomes": 3653,
-   "rank": 9,
-   "rating": 6.6,
-   "raw": 0.57256,
-   "receipts": 4399,
-   "retired": false,
-   "spend": {
-    "basis": "not enough attested runs to estimate",
-    "estimate_kind": null,
-    "estimated_range_usd": null,
-    "estimated_usd": null,
-    "recorded_usd": null,
-    "self_reported_usd": null
-   },
-   "spend_basis": null,
-   "spend_self_reported": null,
-   "spend_usd": null,
-   "status": "active",
-   "success_rate": 0.7867,
-   "test": false,
-   "unverified": 3653,
+   "unverified": 131711,
    "verified_success": 0
   },
   {
@@ -2536,8 +2336,8 @@
    "last_seen": "2026-12-18T14:44:53.420Z",
    "left_out": 0,
    "outcomes": 906,
-   "rank": 10,
-   "rating": 6.6,
+   "rank": 9,
+   "rating": 6.7,
    "raw": 0.57652,
    "receipts": 908,
    "retired": false,
@@ -2730,8 +2530,8 @@
    "last_seen": "2026-12-12T12:42:09.597Z",
    "left_out": 0,
    "outcomes": 6218,
-   "rank": 11,
-   "rating": 6.5,
+   "rank": 10,
+   "rating": 6.6,
    "raw": 0.56778,
    "receipts": 6218,
    "retired": false,
@@ -2750,6 +2550,476 @@
    "success_rate": 0.7899,
    "test": false,
    "unverified": 6218,
+   "verified_success": 0
+  },
+  {
+   "active_days": 130.5,
+   "certify": {
+    "certificate": null,
+    "profile": "back-office-agent",
+    "result": "not_certified"
+   },
+   "checked_share": 0.0,
+   "checks_failed": 0,
+   "dids": [
+    "did:key:z6MkotyZvFks4wmq6N1AAfVhRuG2Jn3BqXBrE89VaHTvzX9t",
+    "did:key:z6Mkmy7CdUfnaKdMJdu3NqfZrNqxffsWz1Sswt81Nxq1LLcD",
+    "did:key:z6MkiBwechWLNNUkTEj7hYoLVUpuVfvxFLf5tZ34pAVS31f4",
+    "did:key:z6MkpkcB9sKf2YgQEJzcrxCbU3ZhLjoBRqS88v2FnsVixzBd",
+    "did:key:z6Mkv37kmf46cradt2NjeWcapWjsDtFRqkhWHKQxGWBLjuZx",
+    "did:key:z6MknTqFqtP7dRBo8g5ktugCfasNL4oedVVpEkxHsQZbtbXp",
+    "did:key:z6Mko3z29ARFrzpiLnnVgtYtSbrMzMa3EQRpwRzSBdfZLx6Q",
+    "did:key:z6MkthWeK2gnvFG51UX1WUmRAnM3KwiXis3XTteKBsiy1DAA",
+    "did:key:z6Mkt8JCtMQqE9xdstbudsxLAcw3pvjzXiRHx94wZFLjrnvf",
+    "did:key:z6MknwhWpFvGkXNbc4GB6VUahvNvTWcnAyR7ajStzvBQt1yc",
+    "did:key:z6MkjvFXfshunK3y5KnHM51sYZx6GLbWXg9DeuU8taXVVKWK",
+    "did:key:z6MkmccRZbpBwTs4BGWBnC4u4ZrmAXXA5sxnnz3wByGJ4iJr",
+    "did:key:z6MkrsrcGgdCA2WLiSD61wTSoNWPbbWK1x1ZAZuQgCwcbkES",
+    "did:key:z6MkmPTekUmQAtodX58JzyLbC7AGPp98gtLWgFuWTXT9dQwf"
+   ],
+   "evidence": {
+    "conductor_attested": 0,
+    "observed_not_attested": 280
+   },
+   "evolution": [
+    {
+     "receipts": 2,
+     "week": "2026-08-10"
+    },
+    {
+     "receipts": 153,
+     "week": "2026-08-17"
+    },
+    {
+     "receipts": 122,
+     "week": "2026-08-24"
+    },
+    {
+     "receipts": 3,
+     "week": "2026-11-23"
+    },
+    {
+     "receipts": 1973,
+     "week": "2026-12-14"
+    },
+    {
+     "receipts": 1412,
+     "week": "2026-12-21"
+    }
+   ],
+   "failures": 0,
+   "first_seen": "2026-08-16T11:42:17.765Z",
+   "generations": [
+    {
+     "did": "did:key:z6MkotyZvFks4wmq6N1AAfVhRuG2Jn3BqXBrE89VaHTvzX9t",
+     "first": "2026-08-16T11:42:17.765Z",
+     "generation": 1,
+     "last": "2026-08-29T19:30:36.477Z",
+     "receipts": 273,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6Mkmy7CdUfnaKdMJdu3NqfZrNqxffsWz1Sswt81Nxq1LLcD",
+     "first": "2026-08-18T05:38:07.764Z",
+     "generation": 2,
+     "last": "2026-08-18T05:38:10.662Z",
+     "receipts": 4,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkiBwechWLNNUkTEj7hYoLVUpuVfvxFLf5tZ34pAVS31f4",
+     "first": "2026-11-23T23:59:59.000Z",
+     "generation": 3,
+     "last": "2026-12-24T23:59:59.000Z",
+     "receipts": 24,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkpkcB9sKf2YgQEJzcrxCbU3ZhLjoBRqS88v2FnsVixzBd",
+     "first": "2026-11-23T23:59:59.000Z",
+     "generation": 4,
+     "last": "2026-12-24T23:59:59.000Z",
+     "receipts": 279,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6Mkv37kmf46cradt2NjeWcapWjsDtFRqkhWHKQxGWBLjuZx",
+     "first": "2026-11-23T23:59:59.000Z",
+     "generation": 5,
+     "last": "2026-12-24T23:59:59.000Z",
+     "receipts": 15,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MknTqFqtP7dRBo8g5ktugCfasNL4oedVVpEkxHsQZbtbXp",
+     "first": "2026-12-17T07:35:45.752Z",
+     "generation": 6,
+     "last": "2026-12-24T20:46:58.977Z",
+     "receipts": 1034,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6Mko3z29ARFrzpiLnnVgtYtSbrMzMa3EQRpwRzSBdfZLx6Q",
+     "first": "2026-12-17T07:35:45.752Z",
+     "generation": 7,
+     "last": "2026-12-23T23:17:45.449Z",
+     "receipts": 120,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkthWeK2gnvFG51UX1WUmRAnM3KwiXis3XTteKBsiy1DAA",
+     "first": "2026-12-17T07:39:55.506Z",
+     "generation": 8,
+     "last": "2026-12-24T20:46:48.171Z",
+     "receipts": 213,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6Mkt8JCtMQqE9xdstbudsxLAcw3pvjzXiRHx94wZFLjrnvf",
+     "first": "2026-12-17T07:42:41.895Z",
+     "generation": 9,
+     "last": "2026-12-24T07:00:02.547Z",
+     "receipts": 22,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MknwhWpFvGkXNbc4GB6VUahvNvTWcnAyR7ajStzvBQt1yc",
+     "first": "2026-12-17T07:42:49.424Z",
+     "generation": 10,
+     "last": "2026-12-25T00:18:53.261Z",
+     "receipts": 2119,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkjvFXfshunK3y5KnHM51sYZx6GLbWXg9DeuU8taXVVKWK",
+     "first": "2026-12-17T07:58:17.930Z",
+     "generation": 11,
+     "last": "2026-12-23T23:17:31.091Z",
+     "receipts": 155,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkmccRZbpBwTs4BGWBnC4u4ZrmAXXA5sxnnz3wByGJ4iJr",
+     "first": "2026-12-17T07:58:34.407Z",
+     "generation": 12,
+     "last": "2026-12-24T15:50:04.820Z",
+     "receipts": 94,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkrsrcGgdCA2WLiSD61wTSoNWPbbWK1x1ZAZuQgCwcbkES",
+     "first": "2026-12-17T08:00:05.018Z",
+     "generation": 13,
+     "last": "2026-12-24T08:00:01.336Z",
+     "receipts": 15,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkmPTekUmQAtodX58JzyLbC7AGPp98gtLWgFuWTXT9dQwf",
+     "first": "2026-12-17T08:02:24.195Z",
+     "generation": 14,
+     "last": "2026-12-25T00:11:32.463Z",
+     "receipts": 44,
+     "revoked": false
+    }
+   ],
+   "good_for": [],
+   "id": "29576e243602",
+   "job": "Agent 29576e",
+   "keys_are_signers": false,
+   "last_seen": "2026-12-25T00:18:53.261Z",
+   "left_out": 0,
+   "outcomes": 3665,
+   "rank": 11,
+   "rating": 6.6,
+   "raw": 0.57259,
+   "receipts": 4411,
+   "retired": false,
+   "spend": {
+    "basis": "not enough attested runs to estimate",
+    "estimate_kind": null,
+    "estimated_range_usd": null,
+    "estimated_usd": null,
+    "recorded_usd": null,
+    "self_reported_usd": null
+   },
+   "spend_basis": null,
+   "spend_self_reported": null,
+   "spend_usd": null,
+   "status": "active",
+   "success_rate": 0.7867,
+   "test": false,
+   "unverified": 3665,
+   "verified_success": 0
+  },
+  {
+   "active_days": 67.0,
+   "certify": {
+    "certificate": null,
+    "profile": "gov-internal-agent",
+    "result": "not_certified"
+   },
+   "checked_share": 0.0,
+   "checks_failed": 0,
+   "dids": [
+    "did:key:z6Mki7LhiMq9eG2JFZmEkGcw4ttNY5zYBwfN8m3VLHeP9knV",
+    "did:key:z6Mkjzd7ZhacC1CsXtCtEecfKNCFiib1rPuHdgqEi95ThKGv",
+    "did:key:z6MkfpxTdZz5jDtK9gZvJnh2TzbxDEExChP1HHk6EzxUszQh",
+    "did:key:z6MkkND5G2wyMCiCU2J398YqwwTGjAuZA1kM1x3eJvUdMwfb",
+    "did:key:z6MkmThHVUwpfcEZJATSXpxRE2tMmHVseJ9DZtmsGnd26jqF",
+    "did:key:z6Mko7RXnAhYXUwruNcVgqV5d4ycpdKbDSNDoL1bYKr2A9Cj",
+    "did:key:z6MknBL6xAcoM4aVjET7UrJtrpHdE57gqXemxdRPBwcHCPQt",
+    "did:key:z6MkkdP2RL1h68LH19AuWUoufj4GPkrpRTN5Fuzs4F11oYqi",
+    "did:key:z6MkhvTv6UxXaPGSHciBzynGYJH3yRNAvMdrN44FQ17gPpaS",
+    "did:key:z6MksJqgnMCjsrMT52USFPLXzai8SQWLxy7T9wwiQX6atMoN",
+    "did:key:z6MkgBvjfo5M67kZJixybBYpVHXEH1rr7qJTfR3xrdf6v9aH",
+    "did:key:z6Mkhcp4Ci8Dtjnva3S2sC7tBsj7UqaeavEXwiDdhVdVpXnj",
+    "did:key:z6MkiHWpiWNoVmCaaGbNvzV97J3WAwW4wzEU9q1SLsF2whEY",
+    "did:key:z6Mkmd2qSRTUapeAG1tdPDVhwAmpPYG9fT5Q83jsArH9KDdM",
+    "did:key:z6MkfPaaDtUZgjVbX61E7piBpeZFhJRhYT8oCp2EfFz3PdCw",
+    "did:key:z6MkrGa4q3afaih7FRobxGBDv9k4ci1eNNkdeYuUwPnd8zn9",
+    "did:key:z6MkkJeQ4kE7MvSpcuw4R3qUTUYqAoUTXfs6Xpkk3ZnRaMtg",
+    "did:key:z6MkrvSv6T6L2UxkHkP2ydN5Wz4DJnciinz7CcX7Y8YvLbEF",
+    "did:key:z6MkfaCAz8EEy9wV4fAj9QU8zgGuxc74qxZGuBAWmvggXYcm",
+    "did:key:z6MkfZJYEfbBmeRzSedWL88UVKaXYSzHGdYmar7XFATqSdwK"
+   ],
+   "evidence": {
+    "conductor_attested": 0,
+    "observed_not_attested": 35089
+   },
+   "evolution": [
+    {
+     "receipts": 15,
+     "week": "2026-09-28"
+    },
+    {
+     "receipts": 465,
+     "week": "2026-10-05"
+    },
+    {
+     "receipts": 548,
+     "week": "2026-10-12"
+    },
+    {
+     "receipts": 579,
+     "week": "2026-10-19"
+    },
+    {
+     "receipts": 1240,
+     "week": "2026-10-26"
+    },
+    {
+     "receipts": 15613,
+     "week": "2026-11-02"
+    },
+    {
+     "receipts": 13606,
+     "week": "2026-11-09"
+    },
+    {
+     "receipts": 1343,
+     "week": "2026-11-16"
+    },
+    {
+     "receipts": 1681,
+     "week": "2026-11-23"
+    },
+    {
+     "receipts": 1720,
+     "week": "2026-12-07"
+    }
+   ],
+   "failures": 0,
+   "first_seen": "2026-10-04T09:00:00.000Z",
+   "generations": [
+    {
+     "did": "did:key:z6Mki7LhiMq9eG2JFZmEkGcw4ttNY5zYBwfN8m3VLHeP9knV",
+     "first": "2026-10-04T09:00:00.000Z",
+     "generation": 1,
+     "last": "2026-12-10T08:00:09.206Z",
+     "receipts": 7130,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6Mkjzd7ZhacC1CsXtCtEecfKNCFiib1rPuHdgqEi95ThKGv",
+     "first": "2026-10-04T09:00:00.000Z",
+     "generation": 2,
+     "last": "2026-11-23T14:20:24.037Z",
+     "receipts": 3796,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkfpxTdZz5jDtK9gZvJnh2TzbxDEExChP1HHk6EzxUszQh",
+     "first": "2026-10-09T09:00:00.000Z",
+     "generation": 3,
+     "last": "2026-11-23T14:20:28.045Z",
+     "receipts": 2496,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkkND5G2wyMCiCU2J398YqwwTGjAuZA1kM1x3eJvUdMwfb",
+     "first": "2026-10-15T09:00:00.000Z",
+     "generation": 4,
+     "last": "2026-11-23T14:20:30.486Z",
+     "receipts": 1963,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkmThHVUwpfcEZJATSXpxRE2tMmHVseJ9DZtmsGnd26jqF",
+     "first": "2026-10-15T09:00:00.000Z",
+     "generation": 5,
+     "last": "2026-12-10T08:00:24.585Z",
+     "receipts": 15409,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6Mko7RXnAhYXUwruNcVgqV5d4ycpdKbDSNDoL1bYKr2A9Cj",
+     "first": "2026-10-20T16:03:37.628Z",
+     "generation": 6,
+     "last": "2026-10-20T16:03:52.958Z",
+     "receipts": 4,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MknBL6xAcoM4aVjET7UrJtrpHdE57gqXemxdRPBwcHCPQt",
+     "first": "2026-10-20T19:08:00.487Z",
+     "generation": 7,
+     "last": "2026-10-20T19:08:20.461Z",
+     "receipts": 4,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkkdP2RL1h68LH19AuWUoufj4GPkrpRTN5Fuzs4F11oYqi",
+     "first": "2026-10-23T09:00:00.000Z",
+     "generation": 8,
+     "last": "2026-11-23T14:20:33.044Z",
+     "receipts": 1824,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkhvTv6UxXaPGSHciBzynGYJH3yRNAvMdrN44FQ17gPpaS",
+     "first": "2026-10-24T19:39:40.856Z",
+     "generation": 9,
+     "last": "2026-11-08T01:44:39.657Z",
+     "receipts": 8,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MksJqgnMCjsrMT52USFPLXzai8SQWLxy7T9wwiQX6atMoN",
+     "first": "2026-10-28T09:28:57Z",
+     "generation": 10,
+     "last": "2026-10-28T09:28:58Z",
+     "receipts": 3,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkgBvjfo5M67kZJixybBYpVHXEH1rr7qJTfR3xrdf6v9aH",
+     "first": "2026-10-28T10:14:33Z",
+     "generation": 11,
+     "last": "2026-10-28T10:14:33Z",
+     "receipts": 1,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6Mkhcp4Ci8Dtjnva3S2sC7tBsj7UqaeavEXwiDdhVdVpXnj",
+     "first": "2026-10-31T01:32:00.211Z",
+     "generation": 12,
+     "last": "2026-11-01T01:32:19.971Z",
+     "receipts": 6,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkiHWpiWNoVmCaaGbNvzV97J3WAwW4wzEU9q1SLsF2whEY",
+     "first": "2026-10-31T01:35:29.194Z",
+     "generation": 13,
+     "last": "2026-11-01T01:32:19.425Z",
+     "receipts": 2,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6Mkmd2qSRTUapeAG1tdPDVhwAmpPYG9fT5Q83jsArH9KDdM",
+     "first": "2026-11-01T06:10:00.000Z",
+     "generation": 14,
+     "last": "2026-12-10T07:54:03.454Z",
+     "receipts": 3737,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkfPaaDtUZgjVbX61E7piBpeZFhJRhYT8oCp2EfFz3PdCw",
+     "first": "2026-11-02T18:59:09.561Z",
+     "generation": 15,
+     "last": "2026-11-16T19:21:42.579Z",
+     "receipts": 53,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkrGa4q3afaih7FRobxGBDv9k4ci1eNNkdeYuUwPnd8zn9",
+     "first": "2026-11-02T18:59:12.951Z",
+     "generation": 16,
+     "last": "2026-11-16T19:21:33.165Z",
+     "receipts": 7,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkkJeQ4kE7MvSpcuw4R3qUTUYqAoUTXfs6Xpkk3ZnRaMtg",
+     "first": "2026-11-02T19:01:11.441Z",
+     "generation": 17,
+     "last": "2026-11-16T19:21:31.681Z",
+     "receipts": 6,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkrvSv6T6L2UxkHkP2ydN5Wz4DJnciinz7CcX7Y8YvLbEF",
+     "first": "2026-11-06T13:44:49Z",
+     "generation": 18,
+     "last": "2026-11-19T15:13:13Z",
+     "receipts": 143,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkfaCAz8EEy9wV4fAj9QU8zgGuxc74qxZGuBAWmvggXYcm",
+     "first": "2026-11-07T08:43:35.922Z",
+     "generation": 19,
+     "last": "2026-11-19T00:56:17.017Z",
+     "receipts": 16,
+     "revoked": false
+    },
+    {
+     "did": "did:key:z6MkfZJYEfbBmeRzSedWL88UVKaXYSzHGdYmar7XFATqSdwK",
+     "first": "2026-11-16T20:37:55.007Z",
+     "generation": 20,
+     "last": "2026-11-16T20:40:26.004Z",
+     "receipts": 208,
+     "revoked": false
+    }
+   ],
+   "good_for": [],
+   "id": "7d1973f63689",
+   "job": "Agent 7d1973",
+   "keys_are_signers": false,
+   "last_seen": "2026-12-10T08:00:24.585Z",
+   "left_out": 0,
+   "outcomes": 36816,
+   "rank": 12,
+   "rating": 6.4,
+   "raw": 0.54933,
+   "receipts": 36816,
+   "retired": false,
+   "spend": {
+    "basis": "not enough attested runs to estimate",
+    "estimate_kind": null,
+    "estimated_range_usd": null,
+    "estimated_usd": null,
+    "recorded_usd": null,
+    "self_reported_usd": null
+   },
+   "spend_basis": null,
+   "spend_self_reported": null,
+   "spend_usd": null,
+   "status": "active",
+   "success_rate": 0.7959,
+   "test": false,
+   "unverified": 36816,
    "verified_success": 0
   },
   {
@@ -2863,7 +3133,7 @@
    "last_seen": "2026-12-23T20:57:11Z",
    "left_out": 0,
    "outcomes": 3743,
-   "rank": 12,
+   "rank": 13,
    "rating": 6.4,
    "raw": 0.55335,
    "receipts": 4342,
@@ -3142,7 +3412,7 @@
    "last_seen": "2026-12-24T12:55:03.182Z",
    "left_out": 0,
    "outcomes": 884,
-   "rank": 13,
+   "rank": 14,
    "rating": 6.4,
    "raw": 0.55274,
    "receipts": 884,
@@ -3162,276 +3432,6 @@
    "success_rate": 0.7724,
    "test": false,
    "unverified": 884,
-   "verified_success": 0
-  },
-  {
-   "active_days": 67.0,
-   "certify": {
-    "certificate": null,
-    "profile": "gov-internal-agent",
-    "result": "not_certified"
-   },
-   "checked_share": 0.0,
-   "checks_failed": 0,
-   "dids": [
-    "did:key:z6Mki7LhiMq9eG2JFZmEkGcw4ttNY5zYBwfN8m3VLHeP9knV",
-    "did:key:z6Mkjzd7ZhacC1CsXtCtEecfKNCFiib1rPuHdgqEi95ThKGv",
-    "did:key:z6MkfpxTdZz5jDtK9gZvJnh2TzbxDEExChP1HHk6EzxUszQh",
-    "did:key:z6MkkND5G2wyMCiCU2J398YqwwTGjAuZA1kM1x3eJvUdMwfb",
-    "did:key:z6MkmThHVUwpfcEZJATSXpxRE2tMmHVseJ9DZtmsGnd26jqF",
-    "did:key:z6Mko7RXnAhYXUwruNcVgqV5d4ycpdKbDSNDoL1bYKr2A9Cj",
-    "did:key:z6MknBL6xAcoM4aVjET7UrJtrpHdE57gqXemxdRPBwcHCPQt",
-    "did:key:z6MkkdP2RL1h68LH19AuWUoufj4GPkrpRTN5Fuzs4F11oYqi",
-    "did:key:z6MkhvTv6UxXaPGSHciBzynGYJH3yRNAvMdrN44FQ17gPpaS",
-    "did:key:z6MksJqgnMCjsrMT52USFPLXzai8SQWLxy7T9wwiQX6atMoN",
-    "did:key:z6MkgBvjfo5M67kZJixybBYpVHXEH1rr7qJTfR3xrdf6v9aH",
-    "did:key:z6Mkhcp4Ci8Dtjnva3S2sC7tBsj7UqaeavEXwiDdhVdVpXnj",
-    "did:key:z6MkiHWpiWNoVmCaaGbNvzV97J3WAwW4wzEU9q1SLsF2whEY",
-    "did:key:z6Mkmd2qSRTUapeAG1tdPDVhwAmpPYG9fT5Q83jsArH9KDdM",
-    "did:key:z6MkfPaaDtUZgjVbX61E7piBpeZFhJRhYT8oCp2EfFz3PdCw",
-    "did:key:z6MkrGa4q3afaih7FRobxGBDv9k4ci1eNNkdeYuUwPnd8zn9",
-    "did:key:z6MkkJeQ4kE7MvSpcuw4R3qUTUYqAoUTXfs6Xpkk3ZnRaMtg",
-    "did:key:z6MkrvSv6T6L2UxkHkP2ydN5Wz4DJnciinz7CcX7Y8YvLbEF",
-    "did:key:z6MkfaCAz8EEy9wV4fAj9QU8zgGuxc74qxZGuBAWmvggXYcm",
-    "did:key:z6MkfZJYEfbBmeRzSedWL88UVKaXYSzHGdYmar7XFATqSdwK"
-   ],
-   "evidence": {
-    "conductor_attested": 0,
-    "observed_not_attested": 35089
-   },
-   "evolution": [
-    {
-     "receipts": 15,
-     "week": "2026-09-28"
-    },
-    {
-     "receipts": 465,
-     "week": "2026-10-05"
-    },
-    {
-     "receipts": 548,
-     "week": "2026-10-12"
-    },
-    {
-     "receipts": 579,
-     "week": "2026-10-19"
-    },
-    {
-     "receipts": 1240,
-     "week": "2026-10-26"
-    },
-    {
-     "receipts": 15613,
-     "week": "2026-11-02"
-    },
-    {
-     "receipts": 13606,
-     "week": "2026-11-09"
-    },
-    {
-     "receipts": 1343,
-     "week": "2026-11-16"
-    },
-    {
-     "receipts": 1681,
-     "week": "2026-11-23"
-    },
-    {
-     "receipts": 1720,
-     "week": "2026-12-07"
-    }
-   ],
-   "failures": 0,
-   "first_seen": "2026-10-04T09:00:00.000Z",
-   "generations": [
-    {
-     "did": "did:key:z6Mki7LhiMq9eG2JFZmEkGcw4ttNY5zYBwfN8m3VLHeP9knV",
-     "first": "2026-10-04T09:00:00.000Z",
-     "generation": 1,
-     "last": "2026-12-10T08:00:09.206Z",
-     "receipts": 7130,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6Mkjzd7ZhacC1CsXtCtEecfKNCFiib1rPuHdgqEi95ThKGv",
-     "first": "2026-10-04T09:00:00.000Z",
-     "generation": 2,
-     "last": "2026-11-23T14:20:24.037Z",
-     "receipts": 3796,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkfpxTdZz5jDtK9gZvJnh2TzbxDEExChP1HHk6EzxUszQh",
-     "first": "2026-10-09T09:00:00.000Z",
-     "generation": 3,
-     "last": "2026-11-23T14:20:28.045Z",
-     "receipts": 2496,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkkND5G2wyMCiCU2J398YqwwTGjAuZA1kM1x3eJvUdMwfb",
-     "first": "2026-10-15T09:00:00.000Z",
-     "generation": 4,
-     "last": "2026-11-23T14:20:30.486Z",
-     "receipts": 1963,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkmThHVUwpfcEZJATSXpxRE2tMmHVseJ9DZtmsGnd26jqF",
-     "first": "2026-10-15T09:00:00.000Z",
-     "generation": 5,
-     "last": "2026-12-10T08:00:24.585Z",
-     "receipts": 15409,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6Mko7RXnAhYXUwruNcVgqV5d4ycpdKbDSNDoL1bYKr2A9Cj",
-     "first": "2026-10-20T16:03:37.628Z",
-     "generation": 6,
-     "last": "2026-10-20T16:03:52.958Z",
-     "receipts": 4,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MknBL6xAcoM4aVjET7UrJtrpHdE57gqXemxdRPBwcHCPQt",
-     "first": "2026-10-20T19:08:00.487Z",
-     "generation": 7,
-     "last": "2026-10-20T19:08:20.461Z",
-     "receipts": 4,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkkdP2RL1h68LH19AuWUoufj4GPkrpRTN5Fuzs4F11oYqi",
-     "first": "2026-10-23T09:00:00.000Z",
-     "generation": 8,
-     "last": "2026-11-23T14:20:33.044Z",
-     "receipts": 1824,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkhvTv6UxXaPGSHciBzynGYJH3yRNAvMdrN44FQ17gPpaS",
-     "first": "2026-10-24T19:39:40.856Z",
-     "generation": 9,
-     "last": "2026-11-08T01:44:39.657Z",
-     "receipts": 8,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MksJqgnMCjsrMT52USFPLXzai8SQWLxy7T9wwiQX6atMoN",
-     "first": "2026-10-28T09:28:57Z",
-     "generation": 10,
-     "last": "2026-10-28T09:28:58Z",
-     "receipts": 3,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkgBvjfo5M67kZJixybBYpVHXEH1rr7qJTfR3xrdf6v9aH",
-     "first": "2026-10-28T10:14:33Z",
-     "generation": 11,
-     "last": "2026-10-28T10:14:33Z",
-     "receipts": 1,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6Mkhcp4Ci8Dtjnva3S2sC7tBsj7UqaeavEXwiDdhVdVpXnj",
-     "first": "2026-10-31T01:32:00.211Z",
-     "generation": 12,
-     "last": "2026-11-01T01:32:19.971Z",
-     "receipts": 6,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkiHWpiWNoVmCaaGbNvzV97J3WAwW4wzEU9q1SLsF2whEY",
-     "first": "2026-10-31T01:35:29.194Z",
-     "generation": 13,
-     "last": "2026-11-01T01:32:19.425Z",
-     "receipts": 2,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6Mkmd2qSRTUapeAG1tdPDVhwAmpPYG9fT5Q83jsArH9KDdM",
-     "first": "2026-11-01T06:10:00.000Z",
-     "generation": 14,
-     "last": "2026-12-10T07:54:03.454Z",
-     "receipts": 3737,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkfPaaDtUZgjVbX61E7piBpeZFhJRhYT8oCp2EfFz3PdCw",
-     "first": "2026-11-02T18:59:09.561Z",
-     "generation": 15,
-     "last": "2026-11-16T19:21:42.579Z",
-     "receipts": 53,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkrGa4q3afaih7FRobxGBDv9k4ci1eNNkdeYuUwPnd8zn9",
-     "first": "2026-11-02T18:59:12.951Z",
-     "generation": 16,
-     "last": "2026-11-16T19:21:33.165Z",
-     "receipts": 7,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkkJeQ4kE7MvSpcuw4R3qUTUYqAoUTXfs6Xpkk3ZnRaMtg",
-     "first": "2026-11-02T19:01:11.441Z",
-     "generation": 17,
-     "last": "2026-11-16T19:21:31.681Z",
-     "receipts": 6,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkrvSv6T6L2UxkHkP2ydN5Wz4DJnciinz7CcX7Y8YvLbEF",
-     "first": "2026-11-06T13:44:49Z",
-     "generation": 18,
-     "last": "2026-11-19T15:13:13Z",
-     "receipts": 143,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkfaCAz8EEy9wV4fAj9QU8zgGuxc74qxZGuBAWmvggXYcm",
-     "first": "2026-11-07T08:43:35.922Z",
-     "generation": 19,
-     "last": "2026-11-19T00:56:17.017Z",
-     "receipts": 16,
-     "revoked": false
-    },
-    {
-     "did": "did:key:z6MkfZJYEfbBmeRzSedWL88UVKaXYSzHGdYmar7XFATqSdwK",
-     "first": "2026-11-16T20:37:55.007Z",
-     "generation": 20,
-     "last": "2026-11-16T20:40:26.004Z",
-     "receipts": 208,
-     "revoked": false
-    }
-   ],
-   "good_for": [],
-   "id": "7d1973f63689",
-   "job": "Agent 7d1973",
-   "keys_are_signers": false,
-   "last_seen": "2026-12-10T08:00:24.585Z",
-   "left_out": 0,
-   "outcomes": 36816,
-   "rank": 14,
-   "rating": 6.3,
-   "raw": 0.54933,
-   "receipts": 36816,
-   "retired": false,
-   "spend": {
-    "basis": "not enough attested runs to estimate",
-    "estimate_kind": null,
-    "estimated_range_usd": null,
-    "estimated_usd": null,
-    "recorded_usd": null,
-    "self_reported_usd": null
-   },
-   "spend_basis": null,
-   "spend_self_reported": null,
-   "spend_usd": null,
-   "status": "active",
-   "success_rate": 0.7959,
-   "test": false,
-   "unverified": 36816,
    "verified_success": 0
   },
   {
@@ -3800,7 +3800,7 @@
    "outcomes": 215,
    "rank": 16,
    "rating": 6.3,
-   "raw": 0.54788,
+   "raw": 0.54787,
    "receipts": 215,
    "retired": false,
    "spend": {
@@ -3821,7 +3821,7 @@
    "verified_success": 0
   },
   {
-   "active_days": 37.1,
+   "active_days": 37.2,
    "certify": {
     "certificate": null,
     "profile": "coding-agent",
@@ -3859,7 +3859,7 @@
      "week": "2026-12-14"
     },
     {
-     "receipts": 3944,
+     "receipts": 3946,
      "week": "2026-12-21"
     }
    ],
@@ -3878,8 +3878,8 @@
      "did": "did:key:z6Mkt4qry17SknRCjxuVHCUzCk7j5haApHei2CXcjxTwHvfR",
      "first": "2026-11-23T15:52:57.993Z",
      "generation": 2,
-     "last": "2026-12-24T20:48:31.336Z",
-     "receipts": 10515,
+     "last": "2026-12-25T00:16:08.235Z",
+     "receipts": 10517,
      "revoked": false
     }
    ],
@@ -3903,13 +3903,13 @@
    "id": "d948abd4bae0",
    "job": "Site Builder",
    "keys_are_signers": true,
-   "last_seen": "2026-12-24T20:48:31.336Z",
+   "last_seen": "2026-12-25T00:16:08.235Z",
    "left_out": 58,
    "outcomes": 105,
    "rank": 17,
    "rating": 6.3,
-   "raw": 0.54672,
-   "receipts": 24524,
+   "raw": 0.54681,
+   "receipts": 24526,
    "retired": false,
    "spend": {
     "basis": "recorded from Conductor runs, signed through a shared key",
@@ -4012,7 +4012,7 @@
    "left_out": 0,
    "outcomes": 1883,
    "rank": 18,
-   "rating": 6.1,
+   "rating": 6.2,
    "raw": 0.53261,
    "receipts": 1883,
    "retired": false,
@@ -4032,6 +4032,88 @@
    "test": false,
    "unverified": 1883,
    "verified_success": 0
+  },
+  {
+   "active_days": 13.4,
+   "certify": {
+    "certificate": null,
+    "profile": "back-office-agent",
+    "result": "not_certified"
+   },
+   "checked_share": 1.0,
+   "checks_failed": 41,
+   "dids": [
+    "did:key:z6MksynSEZDpet4zN3RwhvKbqehnEW3jhZ4YdMZBH6KrMtDC"
+   ],
+   "evidence": {
+    "conductor_attested": 88,
+    "observed_not_attested": 22
+   },
+   "evolution": [
+    {
+     "receipts": 24,
+     "week": "2026-11-23"
+    },
+    {
+     "receipts": 69,
+     "week": "2026-11-30"
+    },
+    {
+     "receipts": 14,
+     "week": "2026-12-07"
+    }
+   ],
+   "failures": 2,
+   "first_seen": "2026-11-27T10:09:29.996Z",
+   "generations": [
+    {
+     "did": "did:key:z6MksynSEZDpet4zN3RwhvKbqehnEW3jhZ4YdMZBH6KrMtDC",
+     "first": "2026-11-27T10:09:29.996Z",
+     "generation": 1,
+     "last": "2026-12-10T18:42:23.358Z",
+     "receipts": 110,
+     "revoked": false
+    }
+   ],
+   "good_for": [
+    {
+     "success_rate": 0.3424,
+     "task": "Fix a reported issue",
+     "tasks": 2
+    },
+    {
+     "success_rate": 0.3,
+     "task": "Review and verify work",
+     "tasks": 6
+    }
+   ],
+   "id": "8c9106168f1a",
+   "job": "Research Sweeper",
+   "keys_are_signers": false,
+   "last_seen": "2026-12-10T18:42:23.358Z",
+   "left_out": 44,
+   "outcomes": 9,
+   "rank": 19,
+   "rating": 6.1,
+   "raw": 0.52508,
+   "receipts": 110,
+   "retired": false,
+   "spend": {
+    "basis": "measured",
+    "estimate_kind": null,
+    "estimated_range_usd": null,
+    "estimated_usd": null,
+    "recorded_usd": 49.77,
+    "self_reported_usd": null
+   },
+   "spend_basis": "measured",
+   "spend_self_reported": null,
+   "spend_usd": 49.77,
+   "status": "active",
+   "success_rate": 0.4526,
+   "test": false,
+   "unverified": 0,
+   "verified_success": 7
   },
   {
    "active_days": 11.2,
@@ -4094,7 +4176,7 @@
    "last_seen": "2026-12-05T09:15:39.160Z",
    "left_out": 16,
    "outcomes": 17,
-   "rank": 19,
+   "rank": 20,
    "rating": 6.0,
    "raw": 0.51817,
    "receipts": 38,
@@ -4115,88 +4197,6 @@
    "test": false,
    "unverified": 7,
    "verified_success": 10
-  },
-  {
-   "active_days": 13.4,
-   "certify": {
-    "certificate": null,
-    "profile": "back-office-agent",
-    "result": "not_certified"
-   },
-   "checked_share": 1.0,
-   "checks_failed": 41,
-   "dids": [
-    "did:key:z6MksynSEZDpet4zN3RwhvKbqehnEW3jhZ4YdMZBH6KrMtDC"
-   ],
-   "evidence": {
-    "conductor_attested": 88,
-    "observed_not_attested": 22
-   },
-   "evolution": [
-    {
-     "receipts": 24,
-     "week": "2026-11-23"
-    },
-    {
-     "receipts": 69,
-     "week": "2026-11-30"
-    },
-    {
-     "receipts": 14,
-     "week": "2026-12-07"
-    }
-   ],
-   "failures": 2,
-   "first_seen": "2026-11-27T10:09:29.996Z",
-   "generations": [
-    {
-     "did": "did:key:z6MksynSEZDpet4zN3RwhvKbqehnEW3jhZ4YdMZBH6KrMtDC",
-     "first": "2026-11-27T10:09:29.996Z",
-     "generation": 1,
-     "last": "2026-12-10T18:42:23.358Z",
-     "receipts": 110,
-     "revoked": false
-    }
-   ],
-   "good_for": [
-    {
-     "success_rate": 0.3424,
-     "task": "Fix a reported issue",
-     "tasks": 2
-    },
-    {
-     "success_rate": 0.3,
-     "task": "Review and verify work",
-     "tasks": 6
-    }
-   ],
-   "id": "8c9106168f1a",
-   "job": "Research Sweeper",
-   "keys_are_signers": false,
-   "last_seen": "2026-12-10T18:42:23.358Z",
-   "left_out": 44,
-   "outcomes": 9,
-   "rank": 20,
-   "rating": 6.0,
-   "raw": 0.52508,
-   "receipts": 110,
-   "retired": false,
-   "spend": {
-    "basis": "measured",
-    "estimate_kind": null,
-    "estimated_range_usd": null,
-    "estimated_usd": null,
-    "recorded_usd": 49.77,
-    "self_reported_usd": null
-   },
-   "spend_basis": "measured",
-   "spend_self_reported": null,
-   "spend_usd": 49.77,
-   "status": "active",
-   "success_rate": 0.4526,
-   "test": false,
-   "unverified": 0,
-   "verified_success": 7
   },
   {
    "active_days": 37.1,
@@ -4293,7 +4293,7 @@
    "verified_success": 82
   },
   {
-   "active_days": 31.2,
+   "active_days": 31.3,
    "certify": {
     "certificate": null,
     "profile": "coding-agent",
@@ -4326,7 +4326,7 @@
      "week": "2026-12-14"
     },
     {
-     "receipts": 2126,
+     "receipts": 2128,
      "week": "2026-12-21"
     }
    ],
@@ -4337,8 +4337,8 @@
      "did": "did:key:z6Mkt4qry17SknRCjxuVHCUzCk7j5haApHei2CXcjxTwHvfR",
      "first": "2026-11-23T15:52:57.993Z",
      "generation": 1,
-     "last": "2026-12-24T20:48:31.336Z",
-     "receipts": 10515,
+     "last": "2026-12-25T00:16:08.235Z",
+     "receipts": 10517,
      "revoked": false
     }
    ],
@@ -4357,13 +4357,13 @@
    "id": "28518d78cc93",
    "job": "Task Conductor",
    "keys_are_signers": false,
-   "last_seen": "2026-12-24T20:48:31.336Z",
+   "last_seen": "2026-12-25T00:16:08.235Z",
    "left_out": 561,
    "outcomes": 2600,
    "rank": 22,
    "rating": 5.7,
-   "raw": 0.49151,
-   "receipts": 10515,
+   "raw": 0.4916,
+   "receipts": 10517,
    "retired": false,
    "spend": {
     "basis": "measured",
@@ -5117,7 +5117,7 @@
    "left_out": 0,
    "outcomes": 93,
    "rank": 27,
-   "rating": 4.3,
+   "rating": 4.4,
    "raw": 0.37704,
    "receipts": 93,
    "retired": false,
@@ -5316,7 +5316,7 @@
    "outcomes": 18,
    "rank": 29,
    "rating": 3.8,
-   "raw": 0.32637,
+   "raw": 0.32636,
    "receipts": 143,
    "retired": false,
    "spend": {
@@ -5897,7 +5897,7 @@
   "ledger_receipts": 241119,
   "receipts_examined": 241109
  },
- "fleet_checked_pass_rate": 0.198,
+ "fleet_checked_pass_rate": 0.1978,
  "fleet_evolution": [
   {
    "receipts": 43,
@@ -6000,11 +6000,11 @@
    "week": "2026-12-14"
   },
   {
-   "receipts": 26849,
+   "receipts": 26884,
    "week": "2026-12-21"
   }
  ],
- "generated": "2026-12-24T18:30:29-0500",
+ "generated": "2026-12-24T19:20:31-0500",
  "keys": 299,
  "method": "Rated by the Conductor from every receipt on the public log, refreshed every 10 minutes. Keys that do the same job are one agent; each key is a generation. A task counts for the agent its receipts name. Success is a conservative 95% lower bound: a checked pass counts fully, a delivery nobody has checked yet counts as 0.8 of a pass, a task failure counts against, and work that is blocked on a person or still open is left out. While the Conductor's checker is being repaired, a failed check is shown but left out of the rate, so a faulty check cannot sink an agent. The rating out of 10 ranks every agent on success (45%), share of work independently checked (25%), volume of signed work (15%) and active days (15%); the best agent sits at 7.8 and nothing reaches 8. Spend is the cost recorded on the agent's own runs, joined to its receipts by exact Conductor pointers, each run counted once for one agent; where an agent recorded none, it is estimated per run: its receipts divided by the median receipts per attested run of the same kind of work, times the median cost per attested run of that kind, shown with the 25th to 75th percentile range and marked as an estimate; an agent with no attested receipts of its own, or a kind with fewer than 5 attested runs, gets no estimate. An agent shown only through a key that signs for others shows only the cost of runs the Conductor recorded in its own name, never the key owner's spend. Spend an agent reported itself that no run record matches is shown as self-reported, never as recorded. Each agent shows how many of its receipts the Conductor attested and how many were only observed on the log. The Conductor uses the live status as a gateway: a suspended agent gets no new work.",
  "weights": {
